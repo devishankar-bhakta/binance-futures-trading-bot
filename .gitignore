@@ -1,0 +1,23 @@
+# Virtual Environments
+venv/
+env/
+.env/
+
+# Security and Credentials
+.env
+secret_keys.txt
+
+# Generated Log Files
+logs/
+*.log
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary or IDE files
+.vscode/
+.idea/
+*.swp
+.DS_Store
